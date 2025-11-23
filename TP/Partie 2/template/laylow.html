@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html lang="fr"><body>
+
+<div class="container">
+
+    <div class="track-card">
+        <a target="_blank" class="btn-spotify" href="{{ .ExternalUrls.Spotify }}">
+            Écouter sur Spotify
+        </a>
+        <br>
+        <p>Album : {{ .Album.Name }}</p>
+        <h3>Artiste : {{ (index .Artists 0).Name }}</h3>
+        <h2>{{ .Name }}</h2>
+        <img alt="Cover Album" width="300" src="{{ (index .Album.Images 0).Url }}">
+    </div>
+
+    <h1>Titre de Laylow</h1>
+</div>
+
+</body><head>
+    <link rel="stylesheet" href="/stylecss/stylecss.css">
+    <title>Laylow - Maladresse</title>
+    <meta charset="UTF-8">
+</head></html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<body>
+    <div class="album-list">
+        {{range .}}
+            <div class="card">
+                <h2>{{.Name}}</h2>
+                
+                <img width="200" src="{{ (index .Images 0).Url }}">
+                
+                <p>{{.TotalTracks}} musiques</p>
+                <p>Sortie le : {{.ReleaseDate}}</p>
+            </div>
+        {{end}}
+    </div>
+
+    <h1>Albums de Damso</h1>
+</body>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Albums de Damso</title>
+    <link rel="stylesheet" href="/stylecss/stylecss.css">
+</head>
+
+</html>
